@@ -4737,7 +4737,7 @@ var oc = ({ className: e, ...t }) =>
     ...t,
   });
 oc.displayName = `DropdownMenuShortcut`;
-var sc = `https://sagnik-lab.github.io/imdbplay`;
+var sc = `https://imdbplay.pages.dev`;
 function cc(e) {
   return `${sc}/movie/${e}`;
 }

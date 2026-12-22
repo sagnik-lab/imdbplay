@@ -69,13 +69,13 @@ function s() {
                         children: [
                           `You can find the original website here: `,
                           (0, a.jsxs)(`a`, {
-                            href: `https://imdbplay.tech`,
+                            href: `https:/.tech`,
                             target: `_blank`,
                             rel: `noopener noreferrer`,
                             className: `inline-flex items-center gap-2 font-semibold text-brand hover:underline`,
                             children: [
                               (0, a.jsx)(`img`, {
-                                src: `/imdbplay/icon.png`,
+                                src: `/icon.png`,
                                 alt: `IMDbPlay logo`,
                                 className: `h-5 w-5 rounded-md object-contain`,
                               }),

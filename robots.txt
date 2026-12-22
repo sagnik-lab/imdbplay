@@ -116,4 +116,4 @@ Allow: /
 User-agent: YandexBot
 Allow: /
 
-Sitemap: https://sagnik-lab.github.io/imdbplay/sitemap.xml
+Sitemap: https://imdbplay.pages.dev/sitemap.xml

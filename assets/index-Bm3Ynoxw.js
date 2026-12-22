@@ -21887,10 +21887,10 @@ var Ku = wc()({
       { rel: `preconnect`, href: `https://api.themoviedb.org` },
       { rel: `dns-prefetch`, href: `https://image.tmdb.org` },
       { rel: `stylesheet`, href: uu },
-      { rel: `icon`, href: `/imdbplay/favicon.ico`, sizes: `any` },
-      { rel: `icon`, type: `image/png`, href: `/imdbplay/icon.png`, sizes: `512x512` },
-      { rel: `shortcut icon`, type: `image/png`, href: `/imdbplay/icon.png` },
-      { rel: `apple-touch-icon`, href: `/imdbplay/apple-touch-icon.png` },
+      { rel: `icon`, href: `/favicon.ico`, sizes: `any` },
+      { rel: `icon`, type: `image/png`, href: `/icon.png`, sizes: `512x512` },
+      { rel: `shortcut icon`, type: `image/png`, href: `/icon.png` },
+      { rel: `apple-touch-icon`, href: `/apple-touch-icon.png` },
     ],
   }),
   shellComponent: qu,
@@ -21917,7 +21917,7 @@ function Ju() {
     ],
   });
 }
-var Yu = `https://sagnik-lab.github.io/imdbplay`,
+var Yu = `https://imdbplay.pages.dev`,
   Xu = `${Yu}/og-cover.jpg`,
   V = (e = `/`) => `${Yu}${e.startsWith(`/`) ? e : `/${e}`}`,
   Zu = {
@@ -21926,13 +21926,13 @@ var Yu = `https://sagnik-lab.github.io/imdbplay`,
     name: `IMDbPlay`,
     url: Yu,
     logo: Xu,
-    sameAs: [`https://github.com/imdbplay`, `https://x.com/@imdbplay`],
+    sameAs: [`https://github.com`, `https://x.com/@imdbplay`],
   },
   Qu = {
     "@context": `https://schema.org`,
     "@type": `WebSite`,
     name: `IMDbPlay`,
-    alternateName: [`IMDB Play`, `IMDb Play`, `sagnik-lab.github.io/imdbplay`, `IMDbPlayer`],
+    alternateName: [`IMDB Play`, `IMDb Play`, `imdbplay.pages.dev`, `IMDbPlayer`],
     url: `${Yu}/`,
     description: `Watch free movies, TV shows and web series online in HD with multi server playback.`,
     potentialAction: {
@@ -22246,11 +22246,11 @@ var ud = `modulepreload`,
         },
         { property: `og:type`, content: `website` },
         { property: `og:url`, content: V(`/about`) },
-        { property: `og:image`, content: `https://sagnik-lab.github.io/imdbplay/og-cover.jpg` },
+        { property: `og:image`, content: `https://imdbplay.pages.dev/og-cover.jpg` },
         { name: `twitter:card`, content: `summary_large_image` },
         {
           name: `twitter:image`,
-          content: `https://sagnik-lab.github.io/imdbplay/og-cover.jpg`,
+          content: `https://imdbplay.pages.dev/og-cover.jpg`,
         },
       ],
       links: [{ rel: `canonical`, href: V(`/about`) }],
@@ -25602,11 +25602,11 @@ var qf = {
         },
         { property: `og:type`, content: `website` },
         { property: `og:url`, content: V(`/request`) },
-        { property: `og:image`, content: `https://sagnik-lab.github.io/imdbplay/og-cover.jpg` },
+        { property: `og:image`, content: `https://imdbplay.pages.dev/og-cover.jpg` },
         { name: `twitter:card`, content: `summary_large_image` },
         {
           name: `twitter:image`,
-          content: `https://sagnik-lab.github.io/imdbplay/og-cover.jpg`,
+          content: `https://imdbplay.pages.dev/og-cover.jpg`,
         },
       ],
       links: [{ rel: `canonical`, href: V(`/request`) }],
@@ -25817,7 +25817,7 @@ var qf = {
         { property: `og:url`, content: `/watchlist` },
         { name: `robots`, content: `noindex` },
       ],
-      links: [{ rel: `canonical`, href: `/imdbplay/watchlist` }],
+      links: [{ rel: `canonical`, href: `/watchlist` }],
     }),
     component: Oc(
       () =>
@@ -26564,7 +26564,7 @@ async function hm() {
     t.push(Js),
     e.options.serializationAdapters &&
       t.push(...e.options.serializationAdapters),
-    e.update({ basepath: `/imdbplay`, serializationAdapters: t }),
+    e.update({ basepath: ``, serializationAdapters: t }),
     e.stores.ids.get().length || (await Qn(e)),
     e
   );

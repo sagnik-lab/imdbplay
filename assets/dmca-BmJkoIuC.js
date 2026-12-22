@@ -103,7 +103,7 @@ function S() {
                             type: t.type,
                             tmdbId: t.id,
                             title: t.title,
-                            url: `https://sagnik-lab.github.io/imdbplay/${t.type}/${t.id}`,
+                            url: `https://imdbplay.pages.dev/${t.type}/${t.id}`,
                             ...E,
                             status: `pending`,
                             createdAt: f(),
@@ -143,7 +143,7 @@ function S() {
                                       (0, b.jsxs)(`div`, {
                                         className: `truncate text-xs text-muted-foreground`,
                                         children: [
-                                          `sagnik-lab.github.io/imdbplay/`,
+                                          `imdbplay.pages.dev/`,
                                           t.type,
                                           `/`,
                                           t.id,
@@ -211,7 +211,7 @@ function S() {
                                                     c.poster(
                                                       e.poster_path,
                                                       `w200`,
-                                                    ) || `/imdbplay/icon-96.png`,
+                                                    ) || `/icon-96.png`,
                                                   alt: ``,
                                                   loading: `lazy`,
                                                   className: `h-12 w-8 rounded object-cover`,
