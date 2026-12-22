@@ -127,7 +127,32 @@
         ]
       }
     </script>
-<meta content="https://imdbplay.pages.dev/og-cover.jpg" property="og:image:secure_url"/><meta content="image/jpeg" property="og:image:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="IMDbPlay - Watch Movies &amp; TV Shows Free" property="og:image:alt"/><link href="https://imdbplay.pages.dev/favicon.ico" rel="icon"/><link href="https://imdbplay.pages.dev/icon.png" rel="icon"/><link href="https://imdbplay.pages.dev/icon.png" rel="shortcut icon"/><link href="https://imdbplay.pages.dev/apple-touch-icon.png" rel="apple-touch-icon"/></head>
+<meta content="https://imdbplay.pages.dev/og-cover.jpg" property="og:image:secure_url"/><meta content="image/jpeg" property="og:image:type"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="IMDbPlay - Watch Movies &amp; TV Shows Free" property="og:image:alt"/><link href="https://imdbplay.pages.dev/favicon.ico" rel="icon"/><link href="https://imdbplay.pages.dev/icon.png" rel="icon"/><link href="https://imdbplay.pages.dev/icon.png" rel="shortcut icon"/><link href="https://imdbplay.pages.dev/apple-touch-icon.png" rel="apple-touch-icon"/><link rel="icon" type="image/png" sizes="512x512" href="/icon.png"/>
+<script data-imdbplay-favicon-guard="true">
+(function () {
+  var iconHref = "/icon.png";
+  function keepFavicon() {
+    if (!document.head) return;
+    var links = Array.prototype.slice.call(document.head.querySelectorAll('link[rel~="icon"], link[rel="shortcut icon"]'));
+    var icon = links.shift();
+    if (!icon) {
+      icon = document.createElement("link");
+      document.head.appendChild(icon);
+    }
+    links.forEach(function (link) { link.remove(); });
+    icon.setAttribute("rel", "icon");
+    icon.setAttribute("type", "image/png");
+    icon.setAttribute("sizes", "512x512");
+    icon.setAttribute("href", iconHref);
+  }
+  keepFavicon();
+  if (document.head && window.MutationObserver) {
+    new MutationObserver(keepFavicon).observe(document.head, { childList: true });
+  }
+  window.addEventListener("pageshow", keepFavicon);
+})();
+</script>
+</head>
 <body>
 <!--$-->
 <div class="min-h-screen">
