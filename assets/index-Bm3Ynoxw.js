@@ -26577,7 +26577,10 @@ function ym() {
     (vm ||= _m()),
     (0, F.jsx)(Xs, {
       promise: vm,
-      children: (e) => (0, F.jsx)(qc, { router: e }),
+      children: (e) => {
+        document.documentElement.classList.remove("imdbplay-route-pending");
+        return (0, F.jsx)(qc, { router: e });
+      },
     })
   );
 }

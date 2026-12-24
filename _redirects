@@ -1,0 +1,3 @@
+# Serve the SPA entry point for dynamic routes without a browser redirect.
+# Existing files (HTML pages, assets, images, etc.) continue to be served directly.
+/* /index.html 200

@@ -2,6 +2,19 @@
 
 <html lang="en">
 <head>
+<script>
+(function () {
+  var path = window.location.pathname;
+  var isHome = path === "/" || path === "/index.html";
+  if (!isHome) document.documentElement.classList.add("imdbplay-route-pending");
+})();
+</script>
+<style>
+  html.imdbplay-route-pending body > .min-h-screen {
+    visibility: hidden;
+  }
+</style>
+
 <base href="/"/>
 <script>
       (function () {

@@ -2,48 +2,27 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Redirecting... | IMDbPlay</title>
-  <script>
-    (function () {
-      var requested =
-        window.location.pathname +
-        window.location.search +
-        window.location.hash;
-
-      window.location.replace(
-        "/?__gh_route=" + encodeURIComponent(requested)
-      );
-    })();
-  </script>
-<link rel="icon" type="image/png" sizes="512x512" href="/icon.png"/>
-<script data-imdbplay-favicon-guard="true">
-(function () {
-  var iconHref = "/icon.png";
-  function keepFavicon() {
-    if (!document.head) return;
-    var links = Array.prototype.slice.call(document.head.querySelectorAll('link[rel~="icon"], link[rel="shortcut icon"]'));
-    var icon = links.shift();
-    if (!icon) {
-      icon = document.createElement("link");
-      document.head.appendChild(icon);
-    }
-    links.forEach(function (link) { link.remove(); });
-    icon.setAttribute("rel", "icon");
-    icon.setAttribute("type", "image/png");
-    icon.setAttribute("sizes", "512x512");
-    icon.setAttribute("href", iconHref);
-  }
-  keepFavicon();
-  if (document.head && window.MutationObserver) {
-    new MutationObserver(keepFavicon).observe(document.head, { childList: true });
-  }
-  window.addEventListener("pageshow", keepFavicon);
-})();
-</script>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0B0B10">
+  <title>Page not found | IMDbPlay</title>
+  <link rel="icon" type="image/png" sizes="512x512" href="/icon.png">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; background: #0B0B10; color: #f5f5f7;
+      font: 16px/1.5 Inter, system-ui, sans-serif; text-align: center; }
+    main { max-width: 480px; }
+    h1 { margin: 0 0 12px; font-size: 28px; }
+    p { color: #a1a1aa; }
+    a { color: #fff; }
+  </style>
 </head>
 <body>
-  Opening IMDbPlay...
+  <main>
+    <h1>Page not found</h1>
+    <p>The page you're looking for doesn't exist or may have moved.</p>
+    <a href="/">Go to IMDbPlay</a>
+  </main>
 </body>
 </html>
