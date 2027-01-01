@@ -2615,9 +2615,11 @@ function Bn({ onClassic: e }) {
                     className: `relative flex items-center gap-1 rounded-full glass-sheet p-1 animate-sheet-in`,
                     children: [
                       (0, F.jsx)(`button`, {
-                        onClick: () => {
-                          (c((e) => !e), o(!1));
-                        },
+                       onClick: () => {
+                         n({ to: `/search` });
+                         u(!1);
+                         c(!1);
+                       },
                         "aria-label": `Search`,
                         "aria-expanded": s,
                         className: f,
