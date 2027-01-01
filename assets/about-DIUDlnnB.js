@@ -60,7 +60,7 @@ function s() {
                             target: `_blank`,
                             rel: `noopener noreferrer`,
                             className: `font-semibold text-brand hover:underline`,
-                            children: `🐙 @cu-sanjay`,
+                            children: ` @cu-sanjay`,
                           }),
                         ],
                       }),
