@@ -163,7 +163,7 @@ var re = s(`calendar`, [
   ge = [
     {
       id: `vidbolt`,
-      name: `Server 1`,
+      name: ` 1 `,
       note: `Backup server with its own links`,
       movie: ({ tmdb: e }) => `https://vidbolt.xyz/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -171,7 +171,7 @@ var re = s(`calendar`, [
     },
     {
       id: `cinezo`,
-      name: `Server 2`,
+      name: ` 2 `,
       note: `Big library, good for rare titles`,
       movie: ({ tmdb: e }) => `https://player.cinezo.live/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -179,7 +179,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s2`,
-      name: `Server 3`,
+      name: ` 3 `,
       note: `Very fast HD server with subtitles`,
       movie: ({ tmdb: e }) =>
         `https://vidlink.pro/movie/${e}?primaryColor=F5C518&autoplay=true`,
@@ -188,7 +188,7 @@ var re = s(`calendar`, [
     },
     {
       id: `vidstuck`,
-      name: `Server 4`,
+      name: ` 4 `,
       note: `Extra backup when others fail`,
       movie: ({ tmdb: e }) => `https://vidstuck.st/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -196,7 +196,7 @@ var re = s(`calendar`, [
     },
     {
       id: `vaplayer`,
-      name: `Server 5`,
+      name: ` 5 `,
       note: `Clean player, good for new and old titles`,
       movie: ({ tmdb: e }) => `https://vaplayer.ru/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -204,7 +204,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s1`,
-      name: `Server 6`,
+      name: ` 6 `,
       note: `Fastest server, HD with subtitles`,
       movie: ({ tmdb: e }) =>
         `https://player.videasy.ws/embed/movie/${e}?color=F5C518&overlay=true`,
@@ -213,7 +213,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s5`,
-      name: `Server 7`,
+      name: ` 7 `,
       note: `Fresh links, good for new releases`,
       movie: ({ tmdb: e }) => `https://player.vidzee.wtf/embed/movie/${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -221,7 +221,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s10`,
-      name: `Server 8`,
+      name: ` 8 `,
       note: `Remembers where you stopped and resumes`,
       reportsProgress: !0,
       movie: ({ tmdb: e, progress: t }) =>
@@ -231,7 +231,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s3`,
-      name: `Server 9`,
+      name: ` 9 `,
       note: `Reliable server, plays inside the page`,
       movie: ({ tmdb: e, imdb: t }) =>
         `https://vidsrc.sh/embed/movie/${t || e}`,
@@ -240,7 +240,7 @@ var re = s(`calendar`, [
     },
     {
       id: `s4`,
-      name: `Server 10`,
+      name: ` 10 `,
       note: `Fast server with auto next episode`,
       movie: ({ tmdb: e }) =>
         `https://vidfast.vc/movie/${e}?autoPlay=true&theme=F5C518`,
@@ -249,7 +249,7 @@ var re = s(`calendar`, [
     },
     {
       id: `anyembed`,
-      name: `Server 11`,
+      name: ` 11 `,
       note: `Multi source backup, picks the best link itself`,
       movie: ({ tmdb: e }) => `https://anyembed.xyz/embed/tmdb-movie-${e}`,
       tv: ({ tmdb: e, season: t = 1, episode: n = 1 }) =>
@@ -262,7 +262,7 @@ var re = s(`calendar`, [
       movie: ({ tmdb: t }) => `https://${e}/embed/movie?tmdb=${t}`,
       tv: ({ tmdb: t, season: n = 1, episode: r = 1 }) =>
         `https://${e}/embed/tv?tmdb=${t}&season=${n}&episode=${r}`,
-    }))(`vidsrc2.ru`, `Server 12`, `Big library mirror, good for older titles`),
+    }))(`vidsrc2.ru`, ` 12 `, `Big library mirror, good for older titles`),
   ],
   R = e(),
   _e = 12e3,
@@ -461,7 +461,7 @@ function Se({
                     ],
                   }),
                   M
-                    ? `Trailer first, sources stay ready`
+                    ? `Trailer`
                     : (0, R.jsxs)(R.Fragment, {
                         children: [
                           `Server `,
