@@ -464,7 +464,7 @@ function Se({
                     ? `Trailer`
                     : (0, R.jsxs)(R.Fragment, {
                         children: [
-                          `Server `,
+                          `Provider `,
                           (0, R.jsx)(`span`, {
                             className: `font-semibold text-foreground`,
                             children: k.name,
@@ -540,7 +540,7 @@ function Se({
                   }),
                   (0, R.jsx)(`span`, {
                     className: `sm:hidden`,
-                    children: `Sources`,
+                    children: `Providers`,
                   }),
                 ],
               }),
